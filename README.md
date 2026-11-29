@@ -24,7 +24,7 @@ This release is a public educational prototype only. No real accounts, case data
 ## Current features
 - Responsive dark-navy and gold interface
 - Hindi/English interface toggle
-- Bilingual Section Information Center with searchable curated entries for common IPC/BNS provisions, official India Code statute PDFs, NCRB IPC–BNS cross-reference and date-of-law cautions; the in-site summaries are a selected quick reference, not an exhaustive legal database
+- Bilingual Section Information Center with searchable curated entries for common IPC/BNS provisions, official India Code statute PDFs, NCRB IPC–BNS cross-reference and date-of-law cautions; the in-site summaries are a selected quick reference, not an exhaustive legal database; a prominent official India Code portal link covers central and state Acts/sections and subordinate legislation
 - Expanded Hindi/English general guidance on FIR procedure under BNSS Sections 173 and 174, including Zero FIR, e-FIR, non-cognizable information, police refusal, FIR copies, disputed allegations, cyber-fraud reporting and NALSA legal aid, with official references
 - Fictional sample-case manager with search, status filters, edit, delete and draft/review/closed transitions (session memory only)
 - Interactive case-preparation checklist with live completion percentage
