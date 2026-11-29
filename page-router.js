@@ -1,8 +1,7 @@
-/* NYAY SAATHI focused page navigation — robust direct-child section routing. */
+/* NYAY SAATHI focused-page navigation with explicit mobile touch support. */
 (()=>{
- const main=document.querySelector("main");
- if(!main)return;
- const sections=Array.from(main.children).filter(el=>el.tagName==="SECTION"||el.classList.contains("notice"));
+ const main=document.querySelector("main"); if(!main)return;
+ const sections=[...main.children].filter(el=>el.tagName==="SECTION"||el.classList.contains("notice"));
  const footer=document.querySelector("footer");
  const getPage=id=>{
   let node=document.getElementById(id);
@@ -10,36 +9,40 @@
   while(node&&node.parentElement!==main)node=node.parentElement;
   return node&&sections.includes(node)?node:null;
  };
- const showPage=id=>{
+ const show=id=>{
   const page=id&&id!=="home"?getPage(id):null;
-  const home=!page;
-  document.body.classList.toggle("page-mode",!home);
-  sections.forEach(section=>{section.hidden=!home&&section!==page;});
-  if(footer)footer.hidden=!home;
-  if(page){
-   let back=page.querySelector(":scope > .page-back-link");
-   if(!back){
-    back=document.createElement("a");
-    back.className="page-back-link";
-    back.href="#home";
-    back.textContent="← होम पर वापस जाएँ";
-    page.insertBefore(back,page.firstChild);
-   }
+  document.body.classList.toggle("page-mode",!!page);
+  sections.forEach(x=>{x.hidden=!!page&&x!==page;});
+  if(footer)footer.hidden=!!page;
+  if(page&&!page.querySelector(":scope > .page-back-link")){
+   const back=document.createElement("a");back.className="page-back-link";back.href="#home";back.textContent="← होम पर वापस जाएँ";page.prepend(back);
   }
   window.scrollTo(0,0);
  };
- const current=()=>decodeURIComponent((location.hash||"#home").slice(1));
- document.addEventListener("click",event=>{
-  const link=event.target.closest("a[href^='#']");
-  if(!link)return;
-  const id=decodeURIComponent(link.getAttribute("href").slice(1));
-  if(!id||id==="langToggle"||!getPage(id)&&id!=="home")return;
-  event.preventDefault();
-  event.stopPropagation();
-  if(current()!==id)history.pushState({nyayPage:id},"","#"+id);
-  showPage(id);
- },true);
- window.addEventListener("popstate",()=>showPage(current()));
- window.addEventListener("hashchange",()=>showPage(current()));
- showPage(current());
+ const route=id=>{
+  if(id==="home"){history.pushState({nyayPage:"home"},"","#home");show("home");return;}
+  if(!getPage(id))return;
+  history.pushState({nyayPage:id},"","#"+id);show(id);
+ };
+ const anchorFrom=e=>{
+  const path=typeof e.composedPath==="function"?e.composedPath():[e.target];
+  for(const item of path){if(item&&item.tagName==="A"&&item.getAttribute("href")?.startsWith("#"))return item;}
+  return e.target?.closest?.('a[href^="#"]')||null;
+ };
+ let lastTouchAnchor=null,lastTouchAt=0;
+ const handle=(e,isTouch)=>{
+  const a=anchorFrom(e);if(!a)return;
+  const id=decodeURIComponent(a.getAttribute("href").slice(1));
+  if(!id||id==="langToggle"||id!=="home"&&!getPage(id))return;
+  if(isTouch){lastTouchAnchor=a;lastTouchAt=Date.now();}
+  else if(e.type==="click"&&a===lastTouchAnchor&&Date.now()-lastTouchAt<900){e.preventDefault();e.stopImmediatePropagation();return;}
+  e.preventDefault();e.stopPropagation();if(e.stopImmediatePropagation)e.stopImmediatePropagation();
+  route(id);
+ };
+ document.addEventListener("pointerup",e=>{if(e.pointerType==="touch")handle(e,true);},true);
+ document.addEventListener("touchend",e=>{if(!lastTouchAnchor||Date.now()-lastTouchAt>250)handle(e,true);},{capture:true,passive:false});
+ document.addEventListener("click",e=>handle(e,false),true);
+ window.addEventListener("popstate",()=>show(decodeURIComponent(location.hash.slice(1))||"home"));
+ window.addEventListener("hashchange",()=>show(decodeURIComponent(location.hash.slice(1))||"home"));
+ show(decodeURIComponent(location.hash.slice(1))||"home");
 })();
