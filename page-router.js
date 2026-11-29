@@ -1,57 +1,25 @@
-/* NYAY SAATHI focused-page navigation. Use the browser's native click event for both mouse and touch. */
+/* NYAY SAATHI in-page navigation.
+   Keep normal browser anchor navigation so touch, mouse, keyboard and mobile
+   browsers all scroll to the linked section consistently. */
 (()=>{
- const main=document.querySelector("main"); if(!main)return;
- const sections=[...main.children].filter(el=>el.tagName==="SECTION"||el.classList.contains("notice"));
- const footer=document.querySelector("footer");
- const getPage=id=>{
-  let node=document.getElementById(id);
-  if(!node)return null;
-  while(node&&node.parentElement!==main)node=node.parentElement;
-  return node&&sections.includes(node)?node:null;
- };
- const show=id=>{
-  const page=id&&id!=="home"?getPage(id):null;
-  document.body.classList.toggle("page-mode",!!page);
-  sections.forEach(x=>{x.hidden=!!page&&x!==page;});
-  if(footer)footer.hidden=!!page;
-  if(page&&!page.querySelector(":scope > .page-back-link")){
-   const back=document.createElement("a");
-   back.className="page-back-link";
-   back.href="#home";
-   back.textContent="← होम पर वापस जाएँ";
-   page.prepend(back);
-  }
-  window.scrollTo(0,0);
- };
- const route=id=>{
-  if(id==="home"){
-   history.pushState({nyayPage:"home"},"","#home");
-   show("home");
-   return;
-  }
-  if(!getPage(id))return;
-  history.pushState({nyayPage:id},"","#"+id);
-  show(id);
- };
- const anchorFrom=e=>{
-  const path=typeof e.composedPath==="function"?e.composedPath():[e.target];
-  for(const item of path){
-   if(item&&item.tagName==="A"&&item.getAttribute("href")?.startsWith("#"))return item;
-  }
-  return e.target?.closest?.('a[href^="#"]')||null;
- };
- // A single click handler works for mouse, touchscreen taps, keyboard activation,
- // and assistive technology. Avoid competing pointerup/touchend/click handlers.
- document.addEventListener("click",e=>{
-  if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
-  const a=anchorFrom(e); if(!a)return;
-  const id=decodeURIComponent(a.getAttribute("href").slice(1));
-  if(!id||id==="langToggle"||(id!=="home"&&!getPage(id)))return;
-  e.preventDefault();
-  e.stopPropagation();
-  route(id);
- },true);
- window.addEventListener("popstate",()=>show(decodeURIComponent(location.hash.slice(1))||"home"));
- window.addEventListener("hashchange",()=>show(decodeURIComponent(location.hash.slice(1))||"home"));
- show(decodeURIComponent(location.hash.slice(1))||"home");
+ "use strict";
+ // Clear any focused-page state left by an earlier router version.
+ document.body.classList.remove("page-mode");
+ document.querySelectorAll("main > section, main > .notice, footer").forEach(el=>{
+   if(el.hidden) el.hidden=false;
+ });
+ // Native href="#section-id" navigation performs the actual scroll.
+ // Add a small focus aid after the browser has followed an internal link.
+ document.addEventListener("click",event=>{
+   const link=event.target?.closest?.('a[href^="#"]');
+   if(!link || event.defaultPrevented) return;
+   const id=decodeURIComponent(link.getAttribute("href").slice(1));
+   if(!id || id==="langToggle") return;
+   const target=document.getElementById(id);
+   if(!target) return;
+   target.setAttribute("tabindex","-1");
+   // Do not preventDefault: the browser's native hash navigation is reliable
+   // on mobile and preserves normal scrolling through the full page.
+   requestAnimationFrame(()=>target.focus({preventScroll:true}));
+ },false);
 })();
