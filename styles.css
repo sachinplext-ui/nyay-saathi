@@ -803,3 +803,12 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .judgment-howto{margin-top:11px;padding:11px 13px;border-left:3px solid #c59d5b;background:#101e31;color:#c9d5e1;font-size:12px;line-height:1.6}
 .judgment-howto b{color:#f0cf83}
 @media(max-width:650px){.judgment-library{padding-top:22px;padding-bottom:22px}.judgment-search-grid{grid-template-columns:1fr}.judgment-source-card{padding:11px}.judgment-source-card h3{font-size:14px}.judgment-source-card p,.judgment-source-card a{font-size:11px}}
+
+/* App-like single-section navigation: feature cards open focused second-page views */
+.page-mode .topbar nav{display:none}
+.page-mode .topbar{position:sticky;top:0;z-index:100}
+.page-mode footer,.page-mode .official{display:none}
+.page-back-link{display:inline-flex;align-items:center;gap:7px;margin:0 0 16px;padding:8px 13px;border:1px solid #c59d5b88;border-radius:999px;background:#142943;color:#f0cf83;text-decoration:none;font-size:13px;font-weight:700}
+.page-back-link:focus-visible{outline:2px solid #f0cf83;outline-offset:3px}
+.page-mode main>section:not([hidden]){min-height:calc(100svh - 88px)}
+@media(max-width:650px){.page-mode main>section:not([hidden]){padding-top:22px}.page-back-link{margin-bottom:12px}}
