@@ -41,7 +41,12 @@
   const q=normalize(input.value.trim());
   const matches=records.filter(r=>(filter==="all"||r.law===filter)&&(!q||normalize([r.number,r.title,r.en,...r.keys].join(" ")).includes(q)||normalize(r.keys.join(" ")).includes(q)));
   results.replaceChildren();
-  if(!matches.length){addText(results,"p",document.documentElement.lang==="en"?"No match in the curated quick-reference list. Use the full official Act and NCRB cross-reference links below.":"इस चुनी हुई त्वरित सूची में धारा नहीं मिली। नीचे पूर्ण आधिकारिक अधिनियम और NCRB तुलना लिंक देखें।","section-empty");return;}
+  if(!matches.length){
+   const box=document.createElement("div");box.className="section-empty";
+   addText(box,"p",document.documentElement.lang==="en"?"This section is not yet in NYAY SAATHI’s curated quick-reference list. Search the official Government of India repository for the full Act or section.":"यह धारा अभी NYAY SAATHI की चुनी हुई त्वरित सूची में नहीं है। पूरा अधिनियम या धारा भारत सरकार के आधिकारिक संग्रह में खोजें।");
+   const a=document.createElement("a");a.href="https://www.indiacode.nic.in/indiacode/home.jsp";a.target="_blank";a.rel="noopener noreferrer";a.textContent=document.documentElement.lang==="en"?"Open official India Code search ↗":"आधिकारिक India Code में खोजें ↗";a.className="section-fallback-link";box.appendChild(a);
+   results.appendChild(box);return;
+  }
   matches.forEach(r=>{
    const card=document.createElement("article");card.className="section-result-card";
    const top=addText(card,"div","","section-result-top");
