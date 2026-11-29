@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "registry_status": "starter_directory_only",
-  "last_reviewed": "2026-11-28",
+  "last_reviewed": "2026-11-29",
   "notice": "This registry lists official source portals for development. It is not a complete legal database, does not verify any specific law or procedure, and must not be presented as live legal retrieval.",
   "sources": [
     {
@@ -411,6 +411,31 @@
       "official_url": "https://lokpal.gov.in/",
       "verification_status": "official_portal_recorded",
       "scope_note": "The Lokpal's remit depends on the categories and conditions in its governing Act. Do not present it as a universal grievance or corruption complaint channel."
+    },
+    {
+      "source_id": "MP-POLICE-CITIZEN-PORTAL",
+      "name": "Madhya Pradesh Police Citizen Portal",
+      "authority": "Madhya Pradesh Police",
+      "jurisdiction": "Madhya Pradesh",
+      "source_type": [
+        "police_citizen_services",
+        "citizen_information"
+      ],
+      "official_url": "https://citizen.mppolice.gov.in/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Citizen-service portal cross-checked against the Sehore district Government of Madhya Pradesh service page and Indore Police official portal on 29 November 2026. Do not imply that every complaint or FIR can be filed online."
+    },
+    {
+      "source_id": "MP-GOV-DEPARTMENT-DIRECTORY",
+      "name": "Integrated Government Online Directory — Madhya Pradesh",
+      "authority": "National Informatics Centre / Government of India",
+      "jurisdiction": "Madhya Pradesh government directory",
+      "source_type": [
+        "government_department_directory"
+      ],
+      "official_url": "https://igod.gov.in/sg/MP/categories",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Lists Madhya Pradesh government departments. This is a directory only, not a dedicated Home Department website or complaint route."
     }
   ],
   "state_and_ut_register": {
