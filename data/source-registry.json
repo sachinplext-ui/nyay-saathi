@@ -478,6 +478,88 @@
       "official_url": "https://hcraj.nic.in/hcraj/",
       "verification_status": "portal_link_recorded",
       "scope_note": "Official court portal. Verify current bench, case-specific court rules, orders and service availability directly."
+    },
+    {
+      "source_id": "MH-HOME",
+      "name": "Maharashtra Home Department",
+      "authority": "Home Department, Government of Maharashtra",
+      "jurisdiction": "Maharashtra",
+      "source_type": [
+        "department_information",
+        "acts_rules",
+        "citizen_charter"
+      ],
+      "official_url": "https://home.maharashtra.gov.in/en/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Official department portal with directory, documents, citizen charter, RTS services and links to police/ACB/courts."
+    },
+    {
+      "source_id": "MH-POLICE-CITIZEN",
+      "name": "Maharashtra Police — Services for Citizen",
+      "authority": "Maharashtra Police",
+      "jurisdiction": "Maharashtra",
+      "source_type": [
+        "police_citizen_services",
+        "e_complaint",
+        "registered_fir_viewing"
+      ],
+      "official_url": "https://citizen.mahapolice.gov.in/Citizen/MH/index.html",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Official citizen portal. Police information material describes registered FIR viewing and e-complaint registration among services; confirm current registration and service rules. Not every complaint or FIR is necessarily handled online."
+    },
+    {
+      "source_id": "MH-HIGH-COURT",
+      "name": "Bombay High Court",
+      "authority": "High Court of Bombay",
+      "jurisdiction": "Maharashtra and Goa territorial jurisdiction per court jurisdiction sources",
+      "source_type": [
+        "court_information",
+        "judgments",
+        "court_services"
+      ],
+      "official_url": "https://bombayhighcourt.gov.in/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "The High Court's official notice dated 25 February 2026 states the new domain became operational 1 April 2026 and the older nic.in domain was to be discontinued."
+    },
+    {
+      "source_id": "MH-ACB",
+      "name": "Anti-Corruption Bureau Maharashtra",
+      "authority": "Anti-Corruption Bureau, Government of Maharashtra",
+      "jurisdiction": "Maharashtra",
+      "source_type": [
+        "anti_corruption_authority",
+        "public_servant_bribery_complaints"
+      ],
+      "official_url": "https://acb.maharashtra.gov.in/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Current official ACB portal. Verify jurisdiction and current complaint process on the portal; do not treat it as a route for every grievance."
+    },
+    {
+      "source_id": "MH-BCMG",
+      "name": "Bar Council of Maharashtra and Goa",
+      "authority": "Bar Council of Maharashtra and Goa",
+      "jurisdiction": "Maharashtra, Goa and specified Union Territories",
+      "source_type": [
+        "professional_regulator",
+        "advocate_enrolment",
+        "disciplinary_information"
+      ],
+      "official_url": "https://barcouncilmahgoa.org/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Statutory council covers Maharashtra and Goa and specified UTs; it is not a general legal aid or court filing service."
+    },
+    {
+      "source_id": "MH-GAZETTE",
+      "name": "Maharashtra e-Gazette",
+      "authority": "Government of Maharashtra",
+      "jurisdiction": "Maharashtra",
+      "source_type": [
+        "state_gazette",
+        "official_publications"
+      ],
+      "official_url": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Official Gazette search portal. Its notice states certain older publications are not available electronically and may require the Directorate of Archives; verify part, section and date."
     }
   ],
   "state_and_ut_register": {
