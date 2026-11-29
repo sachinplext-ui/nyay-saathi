@@ -427,7 +427,9 @@ document.getElementById("printDraft").addEventListener("click",()=>{const draft=
    const jurisdiction=makeLink(en?"Jurisdiction ↗":"क्षेत्राधिकार ↗",r.high_court_jurisdiction_source_url);
    const gazette=makeLink(en?"Gazette ↗":"राजपत्र ↗",r.state_gazette_url);
    const vigilance=makeLink(en?"Lokayukta ↗":"लोकायुक्त ↗",r.anti_corruption_or_vigilance_authority_url);
-   [police,slsa,court,jurisdiction,gazette,vigilance].filter(Boolean).forEach(a=>links.append(a));
+   const citizenPolice=makeLink(en?"Police citizen portal ↗":"पुलिस नागरिक पोर्टल ↗",r.police_citizen_portal_url);
+   const departments=makeLink(en?"Govt departments ↗":"सरकारी विभाग ↗",r.home_department_directory_url);
+   [police,citizenPolice,departments,slsa,court,jurisdiction,gazette,vigilance].filter(Boolean).forEach(a=>links.append(a));
    if(!links.children.length){const none=document.createElement("span");none.textContent=en?"No portal link recorded":"पोर्टल लिंक दर्ज नहीं";links.append(none)}
    article.append(links);cards.append(article);
   });
