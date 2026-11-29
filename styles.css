@@ -769,3 +769,25 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .law-library-card a{display:inline-block;margin-top:7px;color:#f0cf83;font-size:12px;text-decoration:underline;text-underline-offset:3px}
 .law-library-empty{grid-column:1/-1;text-align:center;color:#c9d5e1;padding:16px;border:1px dashed #52657b;border-radius:9px}
 @media(max-width:650px){.law-library-results{grid-template-columns:1fr}}
+
+/* Compact All India Law Library layout */
+#all-india-library{padding-top:22px;padding-bottom:22px}
+#all-india-library .section-head{margin-bottom:12px}
+#all-india-library .law-library-panel{padding:11px}
+#all-india-library .law-library-panel>label{margin-bottom:5px;font-size:13px}
+#all-india-library .law-library-panel>input{padding:9px 11px;font-size:13px}
+#all-india-library .law-library-filters{gap:5px;margin:8px 0}
+#all-india-library .law-library-filter{padding:5px 9px;font-size:11px}
+#all-india-library .law-library-results{gap:7px;margin-top:8px}
+#all-india-library .law-library-card{padding:8px 10px}
+#all-india-library .law-library-card h3{margin:0 0 3px;font-size:12px;line-height:1.35}
+#all-india-library .law-library-card p{margin:2px 0;font-size:10px;line-height:1.4}
+#all-india-library .law-library-card a{margin-top:4px;font-size:10px}
+#all-india-library .section-legal-note{margin-top:8px;padding:8px 10px;font-size:10px}
+#all-india-library .all-laws-panel{margin-top:8px;padding:10px;gap:8px}
+#all-india-library .all-laws-panel h3{font-size:14px}
+#all-india-library .all-laws-panel p{font-size:11px;line-height:1.45}
+#all-india-library .all-laws-panel .btn{padding:8px 10px;font-size:11px}
+.law-library-more{display:block;margin:10px auto 0;padding:8px 14px;border:1px solid #c59d5b88;border-radius:9px;background:#152943;color:#f0cf83;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.law-library-more:focus-visible{outline:2px solid #d9b66f;outline-offset:2px}
+@media(max-width:650px){#all-india-library{padding-top:18px;padding-bottom:18px}#all-india-library .law-library-results{grid-template-columns:1fr}}
