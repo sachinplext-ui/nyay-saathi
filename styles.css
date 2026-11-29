@@ -812,3 +812,6 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .page-back-link:focus-visible{outline:2px solid #f0cf83;outline-offset:3px}
 .page-mode main>section:not([hidden]){min-height:calc(100svh - 88px)}
 @media(max-width:650px){.page-mode main>section:not([hidden]){padding-top:22px}.page-back-link{margin-bottom:12px}}
+
+/* Mobile tap reliability for navigation links */
+.topbar a,.topbar-actions a,.hero-side-panel a,.feature-ribbon a,.hero-actions a,.cards a{touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
