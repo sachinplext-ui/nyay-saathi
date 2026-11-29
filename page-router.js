@@ -4,16 +4,16 @@
 (()=>{
  "use strict";
  const pages={
-  home:{ids:["home","platform-preview"],label:"होम"},
-  dashboard:{ids:["case-preview"],label:"Dashboard"},
-  fir:{ids:["fir-help"],label:"FIR सहायता"},
-  assistant:{ids:["assistant"],label:"AI Legal Assistant"},
-  guides:{ids:["guides","jurisdiction-directory","anti-corruption-guide"],label:"कानूनी गाइड"},
-  sections:{ids:["section-center"],label:"धारा खोजें"},
-  judgments:{ids:["judgment-library"],label:"Court Judgments"},
-  library:{ids:["all-india-library"],label:"All India Legal Library"},
-  lawyer:{ids:["lawyer-connect"],label:"Lawyer Connect"},
-  documents:{ids:["drafts"],label:"Document Generator"}
+  home:{ids:["home","platform-preview"]},
+  dashboard:{ids:["case-preview"]},
+  fir:{ids:["fir-help"]},
+  assistant:{ids:["assistant"]},
+  guides:{ids:["guides","jurisdiction-directory","anti-corruption-guide"]},
+  sections:{ids:["section-center"]},
+  judgments:{ids:["judgment-library"]},
+  library:{ids:["all-india-library"]},
+  lawyer:{ids:["lawyer-connect"]},
+  documents:{ids:["drafts"]}
  };
  const idToPage={
   home:"home","platform-preview":"home","case-preview":"dashboard",
@@ -29,10 +29,13 @@
  document.body.classList.add("page-mode");
  document.body.dataset.page=current;
  document.querySelectorAll("main > section").forEach(section=>{
-   section.hidden=!allowed.has(section.id);\n   section.style.display=section.hidden?"none":"";
+   section.hidden=!allowed.has(section.id);
+   section.style.display=section.hidden?"none":"";
  });
- document.querySelectorAll("main > .notice").forEach(el=>el.hidden=current!=="home";\n   el.style.display=el.hidden?"none":"";
- // Add a persistent way back to the dashboard on every focused page.
+ document.querySelectorAll("main > .notice").forEach(el=>{
+   el.hidden=current!=="home";
+   el.style.display=el.hidden?"none":"";
+ });
  const actions=document.querySelector(".topbar-actions");
  if(actions&&!actions.querySelector("[data-page-home]")){
    const home=document.createElement("a");
@@ -42,8 +45,6 @@
    home.textContent="⌂ Dashboard";
    actions.prepend(home);
  }
- // Convert in-page links into real page URLs. Links to sections on the
- // current page remain native anchors.
  document.addEventListener("click",event=>{
    const link=event.target?.closest?.('a[href^="#"]');
    if(!link||event.defaultPrevented)return;
@@ -60,7 +61,5 @@
    target.setAttribute("tabindex","-1");
    requestAnimationFrame(()=>target.focus({preventScroll:true}));
  },false);
- // Keep browser back/forward navigation working naturally and start each
- // focused page at its top rather than at a stale scroll position.
  if(!location.hash)window.scrollTo(0,0);
 })();
