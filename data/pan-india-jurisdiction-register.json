@@ -469,15 +469,15 @@
     {
       "state_or_ut": "Rajasthan",
       "police_authority_url": "https://police.rajasthan.gov.in",
-      "home_department_url": null,
+      "home_department_url": "https://home.rajasthan.gov.in/homedept#",
       "state_legal_services_authority_url": "https://rajasthan.nalsa.gov.in/",
       "state_bar_council_url": null,
-      "anti_corruption_or_vigilance_authority_url": null,
+      "anti_corruption_or_vigilance_authority_url": "https://home.rajasthan.gov.in/acb#",
       "state_gazette_url": null,
-      "high_court_url": null,
-      "last_verified_at": "2026-11-28",
-      "verification_status": "portal_link_recorded",
-      "notes": "NALSA official website directory lists this State Legal Services Authority portal. This confirms a directory listing only, not current contact details, eligibility decisions, filing steps or service availability. High Court territorial-jurisdiction name recorded from the Supreme Court of India's jurisdiction annexure; exact court website and current service workflow still require separate verification. Police authority portal link recorded from the National Investigation Agency (Ministry of Home Affairs) State Police Organisations directory, checked 28 November 2026. This confirms a directory link only; it does not verify complaint registration, FIR filing, citizen-service availability or jurisdiction-specific procedure. Common State Gazette index link recorded from the Government of India's e-Gazette State Gazette directory checked 28 November 2026. This is a shared index, not a verified direct Gazette portal or current publication feed for this specific State/UT. e-Gazette State Gazette link is not displayed to users: user-reported browser screenshot on 28 November 2026 showed 'Sorry, this page is not available'. Keep pending until a stable, independently tested State Gazette destination is confirmed.",
+      "high_court_url": "https://hcraj.nic.in/hcraj/",
+      "last_verified_at": "2026-11-29",
+      "verification_status": "partially_verified",
+      "notes": "NALSA official website directory lists this State Legal Services Authority portal. This confirms a directory listing only, not current contact details, eligibility decisions, filing steps or service availability. High Court territorial-jurisdiction name recorded from the Supreme Court of India's jurisdiction annexure; exact court website and current service workflow still require separate verification. Police authority portal link recorded from the National Investigation Agency (Ministry of Home Affairs) State Police Organisations directory, checked 28 November 2026. This confirms a directory link only; it does not verify complaint registration, FIR filing, citizen-service availability or jurisdiction-specific procedure. Common State Gazette index link recorded from the Government of India's e-Gazette State Gazette directory checked 28 November 2026. This is a shared index, not a verified direct Gazette portal or current publication feed for this specific State/UT. e-Gazette State Gazette link is not displayed to users: user-reported browser screenshot on 28 November 2026 showed 'Sorry, this page is not available'. Keep pending until a stable, independently tested State Gazette destination is confirmed. On 29 November 2026, Rajasthan Home Department and Anti-Corruption Bureau microsite URLs were cross-checked against the Government of Rajasthan portal-maintenance RFQ website inventory (2025); Rajasthan High Court official website was cross-checked against the court's own portal and a Government of Rajasthan-linked institutional directory. These confirm portal destinations only, not current filing routes or case services. Rajasthan Bar Council portal remains unconfirmed and is left blank.",
       "state_legal_services_source": "NALSA official portal directory: https://nalsa.gov.in/",
       "high_court_name": "Rajasthan High Court",
       "high_court_jurisdiction_source_url": "https://www.sci.gov.in/jurisdiction/",
@@ -485,7 +485,13 @@
       "police_authority_source_url": "https://nia.mha.gov.in/en/state-police-organisations",
       "police_authority_checked": "2026-11-28",
       "state_gazette_source_url": "https://egazette.gov.in/",
-      "state_gazette_checked": "2026-11-28"
+      "state_gazette_checked": "2026-11-28",
+      "home_department_source_url": "https://risl.rajasthan.gov.in/tenders/pdf/RFQ_Website_140725113822.pdf",
+      "high_court_source_url": "https://hcraj.nic.in/hcraj/",
+      "anti_corruption_source_url": "https://risl.rajasthan.gov.in/tenders/pdf/RFQ_Website_140725113822.pdf",
+      "unresolved_fields": [
+        "Rajasthan Bar Council official portal and current contact details require confirmation; portal URLs do not establish complaint procedure or filing eligibility."
+      ]
     },
     {
       "state_or_ut": "Sikkim",
