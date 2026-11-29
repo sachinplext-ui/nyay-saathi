@@ -43,7 +43,7 @@ This release is a public educational prototype only. No real accounts, case data
 - Gazette links are suppressed while the official e-Gazette State Gazette page has a user-reported access failure; no unverified destination is displayed.
 - Anti-corruption guidance distinguishes CVC's limited central-government remit, Lokpal's statutory remit and state-level Lokayukta/ACB channels; only jurisdiction-specific links recorded in the register are displayed.
 
-## Important limitations
+- Court Judgment Library with verified official links to Supreme Court Reports (SCR), High Court Judgments & Orders Search, eCourts Services and the eCourts/NJDG gateway; NYAY SAATHI does not host or analyze judgments itself.\n\n## Important limitations
 - The assistant is a rules-based demo, not a connected AI model and not a lawyer. The optional API endpoint remains disabled until verified legal-source retrieval and citation handling are implemented.
 - Assistant questions are handled by the browser-side rules demo; do not enter real names, contact details, case identifiers or private documents.
 - It does not assess individual cases or predict legal outcomes.
