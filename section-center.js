@@ -44,7 +44,7 @@
   if(!matches.length){
    const box=document.createElement("div");box.className="section-empty";
    addText(box,"p",document.documentElement.lang==="en"?"This section is not yet in NYAY SAATHI’s curated quick-reference list. Search the official Government of India repository for the full Act or section.":"यह धारा अभी NYAY SAATHI की चुनी हुई त्वरित सूची में नहीं है। पूरा अधिनियम या धारा भारत सरकार के आधिकारिक संग्रह में खोजें।");
-   const a=document.createElement("a");a.href="https://www.indiacode.nic.in/indiacode/home.jsp";a.target="_blank";a.rel="noopener noreferrer";a.textContent=document.documentElement.lang==="en"?"Open official India Code search ↗":"आधिकारिक India Code में खोजें ↗";a.className="section-fallback-link";box.appendChild(a);
+   const a=document.createElement("a");a.href="https://indiacode.gov.in/";a.target="_blank";a.rel="noopener noreferrer";a.textContent=document.documentElement.lang==="en"?"Open official India Code search ↗":"आधिकारिक India Code में खोजें ↗";a.className="section-fallback-link";box.appendChild(a);
    results.appendChild(box);return;
   }
   matches.forEach(r=>{
