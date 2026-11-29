@@ -129,6 +129,25 @@
       </div>
       <div class="section-legal-note"><b>महत्वपूर्ण सूचना:</b> यह शुरुआती शैक्षिक जानकारी है, कानूनी सलाह नहीं। किसी FIR में धारा लिखे होने से आरोप सिद्ध नहीं होता। सही कानून घटना की तारीख, लागू संशोधन, तथ्य और न्यायिक व्याख्या पर निर्भर करता है।</div>
     </section>
+    <section id="all-india-library" class="section section-center">
+      <div class="section-head"><div><span class="eyebrow">NYAY SAATHI • ALL INDIA LAW LIBRARY</span><h2>भारत की कानून लाइब्रेरी</h2></div><p>प्रमुख केंद्रीय अधिनियमों की विषयवार त्वरित सूची और आधिकारिक India Code खोज।</p></div>
+      <div class="law-library-panel">
+        <label for="lawLibrarySearch">अधिनियम का नाम या विषय खोजें</label>
+        <input id="lawLibrarySearch" type="search" maxlength="100" placeholder="जैसे सूचना का अधिकार, IT Act, विवाह, उपभोक्ता">
+        <div class="law-library-filters" role="group" aria-label="कानून की श्रेणी">
+          <button type="button" class="law-library-filter active" data-law-category="all">सभी</button>
+          <button type="button" class="law-library-filter" data-law-category="criminal">आपराधिक</button>
+          <button type="button" class="law-library-filter" data-law-category="rights">अधिकार</button>
+          <button type="button" class="law-library-filter" data-law-category="family">परिवार</button>
+          <button type="button" class="law-library-filter" data-law-category="business">व्यापार / नागरिक</button>
+          <button type="button" class="law-library-filter" data-law-category="digital">डिजिटल</button>
+        </div>
+        <p id="lawLibraryCount" class="section-search-hint" aria-live="polite">प्रमुख अधिनियमों की सूची लोड हो रही है…</p>
+        <div id="lawLibraryResults" class="law-library-results" aria-live="polite"></div>
+      </div>
+      <div class="section-legal-note"><b>कवरेज की स्थिति:</b> यह प्रमुख केंद्रीय कानूनों की चुनी हुई सूची है, भारत के सभी केंद्रीय/राज्य अधिनियमों की पूर्ण सूची नहीं। राज्य और केंद्रशासित प्रदेश के अधिनियम, नियम व संशोधन India Code के आधिकारिक खोज पोर्टल पर अलग से जाँचें।</div>
+      <div class="all-laws-panel"><div><span class="eyebrow">OFFICIAL GOVERNMENT SOURCE</span><h3>सभी केंद्रीय, राज्य और UT कानून</h3><p>India Code में Acts, Sections और Subordinate Legislations को खोजें। कानून की वर्तमान स्थिति, संशोधन और लागू होने की तारीख मूल अधिनियम/राजपत्र से सत्यापित करें।</p></div><a class="btn gold" href="https://indiacode.gov.in/" target="_blank" rel="noopener">India Code खोलें ↗</a></div>
+    </section>
     <section id="guides" class="section"><div class="section-head"><div><span class="eyebrow" data-i18n="learn">सीखें और समझें</span><h2 data-i18n="guidesTitle">कानूनी गाइड</h2></div><p data-i18n="guidesSub">आम कानूनी सवालों पर सरल शुरुआती जानकारी।</p></div>
       <div class="guide-tools"><label for="guideSearch">गाइड खोजें / Search guides</label><input id="guideSearch" type="search" maxlength="80" placeholder="FIR, साइबर, कानूनी सहायता... / FIR, cyber, legal aid..."><p id="guideCount" class="guide-count" aria-live="polite">5 गाइड उपलब्ध हैं</p><p id="guideEmpty" class="guide-empty" role="status" hidden>कोई मिलती-जुलती गाइड नहीं मिली। / No matching guide found.</p></div>
       <div class="cards">
@@ -242,6 +261,7 @@
   <footer><span>⚖ NYAY SAATHI</span><span data-i18n="footer">सामान्य जानकारी के लिए • कानूनी सलाह का विकल्प नहीं</span><nav class="footer-links" aria-label="Help and policies"><a href="help-contact.html">Help & Contact / सहायता</a><a href="privacy.html">Privacy Policy / गोपनीयता नीति</a><a href="data-retention.html">Data Retention / डेटा हटाने की नीति</a><a href="legal-rights.html">Legal Rights Library / कानूनी अधिकार</a></nav></footer>
   <script src="app.js?v=76"></script>
   <script src="section-center.js?v=1"></script>
+  <script src="law-library.js?v=1"></script>
   <script src="cases.js?v=12"></script>
 </body>
 </html>
