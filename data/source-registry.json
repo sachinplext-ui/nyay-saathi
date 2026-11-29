@@ -436,6 +436,48 @@
       "official_url": "https://igod.gov.in/sg/MP/categories",
       "verification_status": "portal_link_recorded",
       "scope_note": "Lists Madhya Pradesh government departments. This is a directory only, not a dedicated Home Department website or complaint route."
+    },
+    {
+      "source_id": "RJ-HOME-DEPT",
+      "name": "Rajasthan Home Department",
+      "authority": "Government of Rajasthan, Home Department",
+      "jurisdiction": "Rajasthan",
+      "source_type": [
+        "department_information",
+        "official_orders"
+      ],
+      "official_url": "https://home.rajasthan.gov.in/homedept#",
+      "verification_status": "portal_link_recorded",
+      "supporting_source_url": "https://risl.rajasthan.gov.in/tenders/pdf/RFQ_Website_140725113822.pdf",
+      "scope_note": "Portal URL is listed in a Government of Rajasthan portal-maintenance RFQ inventory. This confirms a department website destination only, not a complaint filing route."
+    },
+    {
+      "source_id": "RJ-ACB",
+      "name": "Rajasthan Anti-Corruption Bureau",
+      "authority": "Government of Rajasthan, Home Department",
+      "jurisdiction": "Rajasthan",
+      "source_type": [
+        "anti_corruption_authority",
+        "department_information"
+      ],
+      "official_url": "https://home.rajasthan.gov.in/acb#",
+      "verification_status": "portal_link_recorded",
+      "supporting_source_url": "https://risl.rajasthan.gov.in/tenders/pdf/RFQ_Website_140725113822.pdf",
+      "scope_note": "ACB microsite is listed in a Government of Rajasthan portal-maintenance RFQ inventory. Verify current jurisdiction and complaint procedure on the official portal before providing guidance."
+    },
+    {
+      "source_id": "RJ-HIGH-COURT",
+      "name": "Rajasthan High Court",
+      "authority": "Rajasthan High Court",
+      "jurisdiction": "Rajasthan",
+      "source_type": [
+        "court_information",
+        "judgments",
+        "court_services"
+      ],
+      "official_url": "https://hcraj.nic.in/hcraj/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Official court portal. Verify current bench, case-specific court rules, orders and service availability directly."
     }
   ],
   "state_and_ut_register": {
