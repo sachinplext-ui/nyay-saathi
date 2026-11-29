@@ -633,6 +633,76 @@
       "verification_status": "portal_link_recorded",
       "supporting_source_url": "https://www.barcouncilofindia.org/info/sbc",
       "scope_note": "Official State Bar Council portal cross-checked with the Bar Council of India's State Bar Council directory. It is a professional regulator, not a general legal aid or court filing service."
+    },
+    {
+      "source_id": "GJ-POLICE",
+      "name": "Gujarat Police",
+      "authority": "Gujarat Police, Government of Gujarat",
+      "jurisdiction": "Gujarat",
+      "source_type": [
+        "state_police_organisation",
+        "official_police_portal_discovery"
+      ],
+      "official_url": "https://police.gujarat.gov.in",
+      "supporting_source_url": "https://nia.mha.gov.in/en/state-police-organisations",
+      "verification_status": "official_directory_link_recorded",
+      "scope_note": "Destination appears in the NIA (Ministry of Home Affairs) State Police Organisations directory. This confirms a police-organisation link only; citizen complaint, e-FIR, FIR-viewing and online filing workflows are not verified."
+    },
+    {
+      "source_id": "GJ-HOME",
+      "name": "Gujarat Home Department",
+      "authority": "Home Department, Government of Gujarat",
+      "jurisdiction": "Gujarat",
+      "source_type": [
+        "department_information",
+        "government_orders"
+      ],
+      "official_url": "https://home.gujarat.gov.in/",
+      "supporting_source_url": "https://home.gujarat.gov.in/Upload/IT_ACTION_PLAN_2019_20.pdf",
+      "verification_status": "official_department_domain_recorded",
+      "scope_note": "Home Department publications are hosted on this official Government of Gujarat domain and identify the department's remit. The site is recorded for department information, not as a citizen grievance or FIR filing route."
+    },
+    {
+      "source_id": "GJ-SLSA",
+      "name": "Gujarat State Legal Services Authority",
+      "authority": "Gujarat State Legal Services Authority",
+      "jurisdiction": "Gujarat",
+      "source_type": [
+        "legal_aid",
+        "district_legal_services_directory"
+      ],
+      "official_url": "https://gujarat.nalsa.gov.in/en/",
+      "supporting_source_url": "https://nalsa.gov.in/directory/",
+      "verification_status": "official_nalsa_directory_and_portal_recorded",
+      "scope_note": "Listed in NALSA's official State Legal Services Authority directory; GSLSA portal describes free legal aid and district legal services. Eligibility and district-level process must be confirmed with GSLSA."
+    },
+    {
+      "source_id": "GJ-HIGH-COURT",
+      "name": "Gujarat High Court",
+      "authority": "High Court of Gujarat",
+      "jurisdiction": "Gujarat",
+      "source_type": [
+        "court_information",
+        "judgments",
+        "court_services"
+      ],
+      "official_url": "https://gujarathighcourt.nic.in/",
+      "verification_status": "official_court_portal_recorded",
+      "scope_note": "Official High Court portal managed by the Registry. Verify current court rules, bench/jurisdiction and case-specific services directly."
+    },
+    {
+      "source_id": "GJ-BAR-COUNCIL",
+      "name": "Bar Council of Gujarat",
+      "authority": "Bar Council of Gujarat",
+      "jurisdiction": "Gujarat",
+      "source_type": [
+        "professional_regulator",
+        "advocate_enrolment",
+        "disciplinary_information"
+      ],
+      "official_url": "https://www.barcouncilofgujarat.org/",
+      "verification_status": "official_statutory_body_portal_recorded",
+      "scope_note": "The portal identifies the Bar Council of Gujarat as a statutory body under the Advocates Act, 1961. It is a professional regulator, not a general legal aid or court filing service."
     }
   ],
   "state_and_ut_register": {
