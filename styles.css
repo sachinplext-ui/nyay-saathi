@@ -740,3 +740,9 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .section-legal-note{max-width:1000px;margin:14px auto 0;padding:12px 14px;border-left:3px solid #c59d5b;background:#101e31;color:#c9d5e1;font-size:12px;line-height:1.65}
 .section-legal-note b{color:#f0cf83}
 @media(max-width:650px){.section-center{padding-top:28px;padding-bottom:28px}.section-results{grid-template-columns:1fr}.section-search-panel{padding:12px}.section-search-row{grid-template-columns:1fr}.section-search-row .btn{width:100%}}
+
+.section-resource-panel{max-width:1000px;margin:14px auto;padding:15px;border:1px solid #c59d5b55;border-radius:12px;background:#101e31}
+.section-resource-panel h3{margin:0 0 6px;color:#f0cf83;font-size:15px}
+.section-resource-panel p{margin:0 0 10px;color:#c9d5e1;font-size:12px;line-height:1.6}
+.section-resource-links{display:flex;flex-wrap:wrap;gap:9px 16px}
+.section-resource-links a{color:#f0cf83;font-size:12px;text-decoration:underline;text-underline-offset:3px}
