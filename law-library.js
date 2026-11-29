@@ -3,6 +3,8 @@
  const input=document.getElementById("lawLibrarySearch"),results=document.getElementById("lawLibraryResults"),count=document.getElementById("lawLibraryCount");
  if(!input||!results||!count)return;
  const official="https://indiacode.gov.in/";
+ const more=document.createElement("button");more.type="button";more.className="law-library-more";more.hidden=true;results.after(more);
+ let expanded=false;
  const laws=[
   ["Bharatiya Nyaya Sanhita, 2023","2023","आपराधिक कानून","criminal","BNS — अपराध और दंड संबंधी नया केंद्रीय अधिनियम।"],
   ["Bharatiya Nagarik Suraksha Sanhita, 2023","2023","आपराधिक प्रक्रिया","criminal","BNSS — आपराधिक प्रक्रिया और जाँच/विचारण संबंधी कानून।"],
@@ -36,9 +38,11 @@
   const q=norm(input.value.trim());
   const found=laws.filter(x=>(category==="all"||x[3]===category)&&(!q||norm(x.join(" ")).includes(q)));
   results.replaceChildren();
-  count.textContent=found.length+" / "+laws.length+" चुने हुए अधिनियम दिख रहे हैं";
+  const searching=Boolean(q);
+  const visible=searching||expanded?found:found.slice(0,6);
+  count.textContent=found.length+" / "+laws.length+" चुने हुए अधिनियम"+(searching?" मिले":" उपलब्ध")+" हैं";
   if(!found.length){const p=document.createElement("p");p.className="law-library-empty";p.textContent="इस चुनी हुई सूची में अधिनियम नहीं मिला। सभी अधिनियम और राज्य कानून India Code में खोजें।";results.appendChild(p);return;}
-  found.forEach(x=>{
+  visible.forEach(x=>{
    const card=document.createElement("article");card.className="law-library-card";
    const h=document.createElement("h3");h.textContent=x[0];card.appendChild(h);
    const meta=document.createElement("p");meta.textContent="वर्ष: "+x[1]+" • विषय: "+x[2];card.appendChild(meta);
@@ -46,8 +50,11 @@
    const a=document.createElement("a");a.href=official;a.target="_blank";a.rel="noopener noreferrer";a.textContent="India Code पर अधिनियम खोजें ↗";card.appendChild(a);
    results.appendChild(card);
   });
+  more.hidden=searching||found.length<=6;
+  more.textContent=expanded?"कम दिखाएँ":"बाकी "+(found.length-6)+" कानून देखें";
  }
- input.addEventListener("input",render);
- document.querySelectorAll("[data-law-category]").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.lawCategory;document.querySelectorAll("[data-law-category]").forEach(x=>x.classList.toggle("active",x===b));render();}));
+ more.addEventListener("click",()=>{expanded=!expanded;render();});
+ input.addEventListener("input",()=>{expanded=false;render();});
+ document.querySelectorAll("[data-law-category]").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.lawCategory;expanded=false;document.querySelectorAll("[data-law-category]").forEach(x=>x.classList.toggle("active",x===b));render();}));
  render();
 })();
