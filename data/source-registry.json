@@ -560,6 +560,79 @@
       "official_url": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx",
       "verification_status": "portal_link_recorded",
       "scope_note": "Official Gazette search portal. Its notice states certain older publications are not available electronically and may require the Directorate of Archives; verify part, section and date."
+    },
+    {
+      "source_id": "UP-POLICE-CITIZEN",
+      "name": "Uttar Pradesh Police — Citizen Services",
+      "authority": "Uttar Pradesh Police, Government of Uttar Pradesh",
+      "jurisdiction": "Uttar Pradesh",
+      "source_type": [
+        "police_citizen_services",
+        "complaint_registration",
+        "e_fir",
+        "fir_viewing"
+      ],
+      "official_url": "https://uppolice.gov.in/",
+      "verification_status": "portal_link_recorded",
+      "supporting_source_url": "https://uppolice.gov.in/article/en/contact-us",
+      "scope_note": "Official site lists complaint registration, e-FIR and FIR viewing. Its current homepage says e-FIR is available only for unknown-accused cases. The contact page separately lists the UP Government Jansunwai portal. Do not present e-FIR as universal."
+    },
+    {
+      "source_id": "UP-HOME",
+      "name": "Uttar Pradesh Home Department",
+      "authority": "Government of Uttar Pradesh, Home Department",
+      "jurisdiction": "Uttar Pradesh",
+      "source_type": [
+        "department_information",
+        "government_directory"
+      ],
+      "official_url": "https://uphome.gov.in/",
+      "verification_status": "portal_link_recorded",
+      "supporting_source_url": "https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_18062025010328varshiki2.pdf",
+      "scope_note": "Legacy Home Department URL is listed in a Government of Uttar Pradesh official websites directory publication. Current availability and public service workflows require separate verification."
+    },
+    {
+      "source_id": "UP-SLSA",
+      "name": "Uttar Pradesh State Legal Services Authority",
+      "authority": "Uttar Pradesh State Legal Services Authority",
+      "jurisdiction": "Uttar Pradesh",
+      "source_type": [
+        "legal_aid",
+        "district_legal_services_directory"
+      ],
+      "official_url": "https://uttarpradesh.nalsa.gov.in/",
+      "verification_status": "portal_link_recorded",
+      "supporting_source_url": "https://nalsa.gov.in/directory/",
+      "scope_note": "Official NALSA directory links to UPSLSA. Verify eligibility and current district process with UPSLSA."
+    },
+    {
+      "source_id": "UP-HIGH-COURT",
+      "name": "Allahabad High Court",
+      "authority": "High Court of Judicature at Allahabad",
+      "jurisdiction": "Uttar Pradesh",
+      "source_type": [
+        "court_information",
+        "judgments",
+        "court_services"
+      ],
+      "official_url": "https://www.allahabadhighcourt.in/",
+      "verification_status": "portal_link_recorded",
+      "scope_note": "Official High Court portal for Allahabad and its Lucknow Bench. Verify the applicable bench, current rules and case-specific court services."
+    },
+    {
+      "source_id": "UP-BAR-COUNCIL",
+      "name": "Bar Council of Uttar Pradesh",
+      "authority": "Bar Council of Uttar Pradesh",
+      "jurisdiction": "Uttar Pradesh",
+      "source_type": [
+        "professional_regulator",
+        "advocate_enrolment",
+        "disciplinary_information"
+      ],
+      "official_url": "https://www.upbarcouncil.in/",
+      "verification_status": "portal_link_recorded",
+      "supporting_source_url": "https://www.barcouncilofindia.org/info/sbc",
+      "scope_note": "Official State Bar Council portal cross-checked with the Bar Council of India's State Bar Council directory. It is a professional regulator, not a general legal aid or court filing service."
     }
   ],
   "state_and_ut_register": {
