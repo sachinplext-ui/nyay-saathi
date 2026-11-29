@@ -5,6 +5,8 @@
  if(!input||!button||!results)return;
  const sources={
   ipc:"https://www.indiacode.nic.in/bitstream/123456789/4219/1/THE-INDIAN-PENAL-CODE-1860.pdf",
+  bnss:"https://www.indiacode.nic.in/bitstream/123456789/21920/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf",
+  bsa:"https://www.indiacode.nic.in/bitstream/123456789/20063/1/a2023-47.pdf",
   bns:"https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
   map:"https://www.ncrb.mha.gov.in/uploads/SankalanPortal/SectionTableBNS.html"
  };
@@ -32,6 +34,7 @@
 
  ];
  let filter="all";
+ // All-India legislation is maintained on the Government of India / NIC India Code portal. The local cards are a curated quick reference, not a complete statutory corpus.
  const normalize=s=>s.toLowerCase().replace(/[\s._-]/g,"").replace(/धारा|section|ipc|bns|भादंसं|भारतीयदंडसंहिता/g,"");
  function addText(parent,tag,text,cls){const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=text;parent.appendChild(el);return el;}
  function render(){
