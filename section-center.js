@@ -4,10 +4,10 @@
  const input=document.getElementById("sectionSearch"),button=document.getElementById("sectionSearchBtn"),results=document.getElementById("sectionResults");
  if(!input||!button||!results)return;
  const sources={
-  ipc:"https://www.indiacode.nic.in/bitstream/123456789/4219/1/THE-INDIAN-PENAL-CODE-1860.pdf",
-  bnss:"https://www.indiacode.nic.in/bitstream/123456789/21920/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf",
-  bsa:"https://www.indiacode.nic.in/bitstream/123456789/20063/1/a2023-47.pdf",
-  bns:"https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf",
+  ipc:"https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+  bnss:"https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+  bsa:"https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content",
+  bns:"https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
   map:"https://www.ncrb.mha.gov.in/uploads/SankalanPortal/SectionTableBNS.html"
  };
  const records=[
@@ -31,11 +31,14 @@
   ,{law:"bns",number:"BNS 318",title:"धोखाधड़ी",en:"Cheating",keys:["318","420","धोखाधड़ी","cheating"],meaning:"यह धारा धोखाधड़ी की परिभाषा और दंड से संबंधित है। अलग उपधाराएँ अलग परिस्थितियों को कवर करती हैं।",successor:"IPC 415/417/420 सहित पुराने cheating प्रावधानों से संबंधित; सटीक तुलना NCRB तालिका में देखें।",caution:"सिर्फ वादा पूरा न होना अपने-आप धोखाधड़ी नहीं; प्रारंभिक बेईमान आशय सहित कानूनी तत्व देखे जाते हैं।",source:sources.bns}
   ,{law:"bns",number:"BNS 352",title:"शांति भंग कराने के आशय से जानबूझकर अपमान",en:"Intentional insult with intent to provoke breach of peace",keys:["352","504","अपमान","शांति भंग","intentional insult"],meaning:"यह धारा जानबूझकर अपमान और उससे शांति भंग कराने के आशय से संबंधित है।",successor:"IPC 504 से संबंधित।",caution:"हर अपमानजनक टिप्पणी अपने-आप इस अपराध के तत्व पूरे नहीं करती।",source:sources.bns}
   ,{law:"bns",number:"BNS 356",title:"मानहानि",en:"Defamation",keys:["356","499","500","मानहानि","defamation"],meaning:"यह धारा मानहानि की परिभाषा और दंड से संबंधित है। इसमें अपवाद और अन्य वैधानिक शर्तें भी हैं।",successor:"IPC 499/500 से संबंधित।",caution:"सत्य, सद्भावना और वैधानिक अपवादों सहित पूरा पाठ पढ़ना जरूरी है।",source:sources.bns}
+  ,{law:"bnss",number:"BNSS 173",title:"संज्ञेय अपराध की सूचना",en:"Information in cognizable cases",keys:["173","एफआईआर","fir","संज्ञेय","cognizable","zero fir"],meaning:"यह धारा संज्ञेय अपराध की सूचना पुलिस को देने और उसे दर्ज करने की प्रक्रिया से संबंधित है। इसमें क्षेत्राधिकार की परवाह किए बिना सूचना देने तथा इलेक्ट्रॉनिक संचार से सूचना देने के प्रावधान भी शामिल हैं; इलेक्ट्रॉनिक सूचना पर हस्ताक्षर की समय-सीमा सहित पूरी शर्तें आधिकारिक पाठ में देखें।",successor:"CrPC 154 से संबंधित।",caution:"राज्य/केंद्रशासित प्रदेश की अधिसूचनाएँ और धारा 173 के संशोधित/स्थानीय प्रावधान भी जाँचें।",source:sources.bnss}
+  ,{law:"bnss",number:"BNSS 174",title:"असंज्ञेय मामलों की सूचना",en:"Information as to non-cognizable cases",keys:["174","असंज्ञेय","non-cognizable","एनसीआर"],meaning:"यह धारा असंज्ञेय अपराध की सूचना दर्ज करने और ऐसे मामले में पुलिस की प्रक्रिया से संबंधित है।",successor:"CrPC 155 से संबंधित।",caution:"पुलिस की जाँच संबंधी शक्तियों और मजिस्ट्रेट के आदेश की शर्तें आधिकारिक पाठ से देखें।",source:sources.bnss}
+  ,{law:"bsa",number:"BSA 63",title:"इलेक्ट्रॉनिक अभिलेखों की ग्राह्यता",en:"Admissibility of electronic records",keys:["63","इलेक्ट्रॉनिक साक्ष्य","डिजिटल साक्ष्य","electronic evidence","digital evidence","65b"],meaning:"यह धारा इलेक्ट्रॉनिक रिकॉर्ड की प्रतियों/कंप्यूटर आउटपुट को साक्ष्य के रूप में प्रस्तुत करने की शर्तों से संबंधित है। प्रमाणपत्र और अनुसूची सहित पूरी प्रक्रिया अधिनियम के पाठ के अनुसार जाँची जानी चाहिए।",successor:"Indian Evidence Act की धारा 65B से संबंधित विषय।",caution:"इलेक्ट्रॉनिक रिकॉर्ड की ग्राह्यता के लिए केवल स्क्रीनशॉट पर्याप्त मानना सही नहीं; वैधानिक शर्तें और न्यायिक व्याख्या जाँचें।",source:sources.bsa}
 
  ];
  let filter="all";
  // All-India legislation is maintained on the Government of India / NIC India Code portal. The local cards are a curated quick reference, not a complete statutory corpus.
- const normalize=s=>s.toLowerCase().replace(/[\s._-]/g,"").replace(/धारा|section|ipc|bns|भादंसं|भारतीयदंडसंहिता/g,"");
+ const normalize=s=>s.toLowerCase().replace(/[\s._-]/g,"").replace(/धारा|section|ipc|bns|bnss|bsa|भादंसं|भारतीयदंडसंहिता/g,"");
  function addText(parent,tag,text,cls){const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=text;parent.appendChild(el);return el;}
  function render(){
   const q=normalize(input.value.trim());
@@ -67,6 +70,6 @@
  input.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();render();}});
  document.querySelectorAll("[data-law-filter]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.lawFilter;document.querySelectorAll("[data-law-filter]").forEach(x=>x.classList.toggle("active",x===b));render();}));
  const langButton=document.getElementById("langToggle");
- langButton?.addEventListener("click",()=>setTimeout(()=>{const en=document.documentElement.lang==="en";const title=document.querySelector("[data-section-title]"),intro=document.querySelector("[data-section-intro]"),label=document.querySelector("[data-section-search-label]"),hint=document.getElementById("sectionSearchHint");if(title)title.textContent=en?"Section Information Center":"धारा जानकारी केंद्र";if(intro)intro.textContent=en?"Search selected IPC and BNS provisions in simple language.":"IPC और BNS की चुनी हुई धाराएँ सरल भाषा में खोजें और तुलना करें।";if(label)label.textContent=en?"Search by section number or topic":"धारा नंबर या विषय खोजें";if(hint)hint.textContent=en?"Examples: 498A, 506, 85, 86, 351 or “intimidation”.":"उदाहरण: 498A, 506, 85, 86, 351 या “धमकी”।";document.getElementById("sectionSearchBtn").textContent=en?"Search":"खोजें";document.querySelectorAll("[data-law-filter]").forEach((b,i)=>b.textContent=(en?["All","Old IPC","New BNS"]:["सभी","पुराना IPC","नया BNS"])[i]);render();},0));
+ langButton?.addEventListener("click",()=>setTimeout(()=>{const en=document.documentElement.lang==="en";const title=document.querySelector("[data-section-title]"),intro=document.querySelector("[data-section-intro]"),label=document.querySelector("[data-section-search-label]"),hint=document.getElementById("sectionSearchHint");if(title)title.textContent=en?"Section Information Center":"धारा जानकारी केंद्र";if(intro)intro.textContent=en?"Search selected IPC and BNS provisions in simple language.":"IPC और BNS की चुनी हुई धाराएँ सरल भाषा में खोजें और तुलना करें।";if(label)label.textContent=en?"Search by section number or topic":"धारा नंबर या विषय खोजें";if(hint)hint.textContent=en?"Examples: 498A, 506, 85, 86, 351 or “intimidation”.":"उदाहरण: 498A, 506, 85, 86, 351 या “धमकी”।";document.getElementById("sectionSearchBtn").textContent=en?"Search":"खोजें";document.querySelectorAll("[data-law-filter]").forEach((b,i)=>b.textContent=(en?["All","Old IPC","New BNS","BNSS","BSA"]:["सभी","पुराना IPC","नया BNS","BNSS","BSA"])[i]);render();},0));
  document.querySelectorAll('a[href="#section-center"]').forEach(a=>a.addEventListener("click",()=>{setTimeout(()=>input.focus({preventScroll:true}),250);}));
 })();
