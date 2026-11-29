@@ -588,16 +588,16 @@
     },
     {
       "state_or_ut": "Uttar Pradesh",
-      "police_authority_url": "https://uppolice.gov.in",
-      "home_department_url": null,
-      "state_legal_services_authority_url": "http://uttarpradesh.nalsa.gov.in/",
-      "state_bar_council_url": null,
+      "police_authority_url": "https://uppolice.gov.in/",
+      "home_department_url": "https://uphome.gov.in/",
+      "state_legal_services_authority_url": "https://uttarpradesh.nalsa.gov.in/",
+      "state_bar_council_url": "https://www.upbarcouncil.in/",
       "anti_corruption_or_vigilance_authority_url": null,
       "state_gazette_url": null,
-      "high_court_url": null,
-      "last_verified_at": "2026-11-28",
-      "verification_status": "portal_link_recorded",
-      "notes": "NALSA official website directory lists this State Legal Services Authority portal. This confirms a directory listing only, not current contact details, eligibility decisions, filing steps or service availability. High Court territorial-jurisdiction name recorded from the Supreme Court of India's jurisdiction annexure; exact court website and current service workflow still require separate verification. Police authority portal link recorded from the National Investigation Agency (Ministry of Home Affairs) State Police Organisations directory, checked 28 November 2026. This confirms a directory link only; it does not verify complaint registration, FIR filing, citizen-service availability or jurisdiction-specific procedure. Common State Gazette index link recorded from the Government of India's e-Gazette State Gazette directory checked 28 November 2026. This is a shared index, not a verified direct Gazette portal or current publication feed for this specific State/UT. e-Gazette State Gazette link is not displayed to users: user-reported browser screenshot on 28 November 2026 showed 'Sorry, this page is not available'. Keep pending until a stable, independently tested State Gazette destination is confirmed.",
+      "high_court_url": "https://www.allahabadhighcourt.in/",
+      "last_verified_at": "2026-11-29",
+      "verification_status": "partially_verified",
+      "notes": "NALSA official website directory lists this State Legal Services Authority portal. This confirms a directory listing only, not current contact details, eligibility decisions, filing steps or service availability. High Court territorial-jurisdiction name recorded from the Supreme Court of India's jurisdiction annexure; exact court website and current service workflow still require separate verification. Police authority portal link recorded from the National Investigation Agency (Ministry of Home Affairs) State Police Organisations directory, checked 28 November 2026. This confirms a directory link only; it does not verify complaint registration, FIR filing, citizen-service availability or jurisdiction-specific procedure. Common State Gazette index link recorded from the Government of India's e-Gazette State Gazette directory checked 28 November 2026. This is a shared index, not a verified direct Gazette portal or current publication feed for this specific State/UT. e-Gazette State Gazette link is not displayed to users: user-reported browser screenshot on 28 November 2026 showed 'Sorry, this page is not available'. Keep pending until a stable, independently tested State Gazette destination is confirmed. On 29 November 2026, Uttar Pradesh Police portal was checked: it lists citizen complaint registration, e-FIR and FIR viewing, and explicitly limits the e-FIR facility to unknown-accused cases; its contact page also lists the UP Government Jansunwai grievance portal. Uttar Pradesh Home Department legacy URL is listed in a Government of Uttar Pradesh official website directory publication; current live availability and citizen services require separate confirmation. UPSLSA portal was cross-checked against NALSA directory and its current official site. Allahabad High Court official portal was checked. Bar Council of Uttar Pradesh official portal was checked and cross-referenced with the Bar Council of India's State Bar Council directory. Lokayukta and Gazette links remain blank pending current primary-source verification.",
       "state_legal_services_source": "NALSA official portal directory: https://nalsa.gov.in/",
       "high_court_name": "Allahabad High Court",
       "high_court_jurisdiction_source_url": "https://www.sci.gov.in/jurisdiction/",
@@ -605,7 +605,15 @@
       "police_authority_source_url": "https://nia.mha.gov.in/en/state-police-organisations",
       "police_authority_checked": "2026-11-28",
       "state_gazette_source_url": "https://egazette.gov.in/",
-      "state_gazette_checked": "2026-11-28"
+      "state_gazette_checked": "2026-11-28",
+      "police_citizen_portal_url": "https://uppolice.gov.in/",
+      "home_department_source_url": "https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_18062025010328varshiki2.pdf",
+      "state_legal_services_source_url": "https://nalsa.gov.in/directory/",
+      "state_bar_council_source_url": "https://www.barcouncilofindia.org/info/sbc",
+      "high_court_source_url": "https://www.allahabadhighcourt.in/",
+      "unresolved_fields": [
+        "Dedicated Lokayukta / anti-corruption authority portal not confirmed from a current official source; keep blank. State Gazette destination not confirmed."
+      ]
     },
     {
       "state_or_ut": "Uttarakhand",
