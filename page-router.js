@@ -29,9 +29,9 @@
  document.body.classList.add("page-mode");
  document.body.dataset.page=current;
  document.querySelectorAll("main > section").forEach(section=>{
-   section.hidden=!allowed.has(section.id);
+   section.hidden=!allowed.has(section.id);\n   section.style.display=section.hidden?"none":"";
  });
- document.querySelectorAll("main > .notice").forEach(el=>el.hidden=current!=="home");
+ document.querySelectorAll("main > .notice").forEach(el=>el.hidden=current!=="home";\n   el.style.display=el.hidden?"none":"";
  // Add a persistent way back to the dashboard on every focused page.
  const actions=document.querySelector(".topbar-actions");
  if(actions&&!actions.querySelector("[data-page-home]")){
